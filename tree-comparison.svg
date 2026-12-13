@@ -39,13 +39,12 @@
 <circle cx="580" cy="315" r="20" class="black"/><text x="580" y="321" text-anchor="middle" class="ntext">10</text>
 <circle cx="648" cy="315" r="20" class="black"/><text x="648" y="321" text-anchor="middle" class="ntext">14</text>
 <text x="540" y="91" text-anchor="middle" class="note">color rules maintain balance</text>
-<path d="M894 137 L820 211 M894 137 L968 211 M820 252 L786 302 M820 252 L854 302 M968 252 L934 302 M968 252 L1002 302" class="edge"/>
-<circle cx="894" cy="128" r="22" class="node"/><text x="894" y="134" text-anchor="middle" class="darktext">12</text>
-<circle cx="820" cy="224" r="22" class="node"/><text x="820" y="230" text-anchor="middle" class="darktext">8</text>
-<circle cx="968" cy="224" r="22" class="node"/><text x="968" y="230" text-anchor="middle" class="darktext">14</text>
-<circle cx="786" cy="315" r="20" class="node"/><text x="786" y="321" text-anchor="middle" class="darktext">4</text>
-<circle cx="854" cy="315" r="20" class="node"/><text x="854" y="321" text-anchor="middle" class="darktext">10</text>
-<circle cx="934" cy="315" r="20" class="node"/><text x="934" y="321" text-anchor="middle" class="darktext">13</text>
-<circle cx="1002" cy="315" r="20" class="hot"/><text x="1002" y="321" text-anchor="middle" class="darktext">15</text>
-<text x="894" y="91" text-anchor="middle" class="note">accessed key is brought upward</text>
+<path d="M894 137 L820 211 M820 252 L786 302 M820 252 L968 302 M786 333 L752 353 M786 333 L854 353" class="edge"/>
+<circle cx="894" cy="128" r="22" class="hot"/><text x="894" y="134" text-anchor="middle" class="darktext">15</text>
+<circle cx="820" cy="224" r="22" class="node"/><text x="820" y="230" text-anchor="middle" class="darktext">12</text>
+<circle cx="968" cy="315" r="20" class="node"/><text x="968" y="321" text-anchor="middle" class="darktext">14</text>
+<circle cx="786" cy="315" r="20" class="node"/><text x="786" y="321" text-anchor="middle" class="darktext">8</text>
+<circle cx="752" cy="353" r="18" class="node"/><text x="752" y="358" text-anchor="middle" class="darktext">4</text>
+<circle cx="854" cy="353" r="18" class="node"/><text x="854" y="358" text-anchor="middle" class="darktext">10</text>
+<text x="894" y="91" text-anchor="middle" class="note">accessed key 15 moved to the root</text>
 </svg>
