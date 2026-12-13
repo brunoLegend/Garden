@@ -2,6 +2,8 @@
 
 A Java learning project with AVL, red-black, and splay tree implementations.
 
+![Illustrated comparison of AVL, red-black, and splay trees](tree-comparison.svg)
+
 ## Implementations
 
 - `avl_nr/` — AVL tree
