@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" role="img" aria-labelledby="title desc">
+<title id="title">Three self-balancing search tree ideas</title>
+<desc id="desc">AVL tree keeps left and right subtree heights close. Red-black tree uses red and black node coloring to enforce balance. Splay tree promotes a recently accessed value toward the root.</desc>
+<defs>
+  <style>
+    .panel{fill:#f7f9fc;stroke:#d7e0eb;stroke-width:2}
+    .heading{font:600 23px Arial,sans-serif;fill:#182b43}
+    .note{font:15px Arial,sans-serif;fill:#51647b}
+    .edge{stroke:#8696aa;stroke-width:3;fill:none;stroke-linecap:round}
+    .node{fill:#fff;stroke:#315b87;stroke-width:3}
+    .black{fill:#243448;stroke:#243448;stroke-width:3}
+    .red{fill:#c84956;stroke:#9d2d3b;stroke-width:3}
+    .ntext{font:600 15px Arial,sans-serif;fill:#fff}
+    .darktext{font:600 15px Arial,sans-serif;fill:#244261}
+    .hot{fill:#fff0d9;stroke:#d99025;stroke-width:4}
+  </style>
+</defs>
+<rect x="18" y="18" width="336" height="354" rx="18" class="panel"/>
+<rect x="372" y="18" width="336" height="354" rx="18" class="panel"/>
+<rect x="726" y="18" width="336" height="354" rx="18" class="panel"/>
+<text x="186" y="58" text-anchor="middle" class="heading">AVL</text>
+<text x="540" y="58" text-anchor="middle" class="heading">Red-black</text>
+<text x="894" y="58" text-anchor="middle" class="heading">Splay</text>
+<path d="M186 137 L112 211 M186 137 L260 211 M112 252 L78 302 M112 252 L146 302 M260 252 L226 302 M260 252 L294 302" class="edge"/>
+<circle cx="186" cy="128" r="22" class="node"/><text x="186" y="134" text-anchor="middle" class="darktext">8</text>
+<circle cx="112" cy="224" r="22" class="node"/><text x="112" y="230" text-anchor="middle" class="darktext">4</text>
+<circle cx="260" cy="224" r="22" class="node"/><text x="260" y="230" text-anchor="middle" class="darktext">12</text>
+<circle cx="78" cy="315" r="20" class="node"/><text x="78" y="321" text-anchor="middle" class="darktext">2</text>
+<circle cx="146" cy="315" r="20" class="node"/><text x="146" y="321" text-anchor="middle" class="darktext">6</text>
+<circle cx="226" cy="315" r="20" class="node"/><text x="226" y="321" text-anchor="middle" class="darktext">10</text>
+<circle cx="294" cy="315" r="20" class="node"/><text x="294" y="321" text-anchor="middle" class="darktext">14</text>
+<text x="186" y="91" text-anchor="middle" class="note">height kept tightly balanced</text>
+<path d="M540 137 L466 211 M540 137 L614 211 M466 252 L432 302 M466 252 L500 302 M614 252 L580 302 M614 252 L648 302" class="edge"/>
+<circle cx="540" cy="128" r="22" class="black"/><text x="540" y="134" text-anchor="middle" class="ntext">8</text>
+<circle cx="466" cy="224" r="22" class="red"/><text x="466" y="230" text-anchor="middle" class="ntext">4</text>
+<circle cx="614" cy="224" r="22" class="red"/><text x="614" y="230" text-anchor="middle" class="ntext">12</text>
+<circle cx="432" cy="315" r="20" class="black"/><text x="432" y="321" text-anchor="middle" class="ntext">2</text>
+<circle cx="500" cy="315" r="20" class="black"/><text x="500" y="321" text-anchor="middle" class="ntext">6</text>
+<circle cx="580" cy="315" r="20" class="black"/><text x="580" y="321" text-anchor="middle" class="ntext">10</text>
+<circle cx="648" cy="315" r="20" class="black"/><text x="648" y="321" text-anchor="middle" class="ntext">14</text>
+<text x="540" y="91" text-anchor="middle" class="note">color rules maintain balance</text>
+<path d="M894 137 L820 211 M894 137 L968 211 M820 252 L786 302 M820 252 L854 302 M968 252 L934 302 M968 252 L1002 302" class="edge"/>
+<circle cx="894" cy="128" r="22" class="node"/><text x="894" y="134" text-anchor="middle" class="darktext">12</text>
+<circle cx="820" cy="224" r="22" class="node"/><text x="820" y="230" text-anchor="middle" class="darktext">8</text>
+<circle cx="968" cy="224" r="22" class="node"/><text x="968" y="230" text-anchor="middle" class="darktext">14</text>
+<circle cx="786" cy="315" r="20" class="node"/><text x="786" y="321" text-anchor="middle" class="darktext">4</text>
+<circle cx="854" cy="315" r="20" class="node"/><text x="854" y="321" text-anchor="middle" class="darktext">10</text>
+<circle cx="934" cy="315" r="20" class="node"/><text x="934" y="321" text-anchor="middle" class="darktext">13</text>
+<circle cx="1002" cy="315" r="20" class="hot"/><text x="1002" y="321" text-anchor="middle" class="darktext">15</text>
+<text x="894" y="91" text-anchor="middle" class="note">accessed key is brought upward</text>
+</svg>
